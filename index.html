@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLCC Math Final Study Hub</title>
+
+<style>
+:root {
+    --primary-blue: #0b3c5d;
+    --secondary-blue: #1f77b4;
+    --accent-orange: #f7941d;
+    --light-gray: #f4f4f4;
+    --dark-text: #222;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-gray);
+    color: var(--dark-text);
+}
+
+nav {
+    background-color: var(--primary-blue);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+    font-size: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li {
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.hero {
+    background: 
+        linear-gradient(rgba(11, 60, 93, 0.85), rgba(11, 60, 93, 0.85)),
+        url(slcc.jpg);
+        
+    background-size: cover;
+    background-position: center 90%;
+    
+    color: white;
+    padding: 80px 30px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+button {
+    background-color: var(--accent-orange);
+    border: none;
+    padding: 12px 20px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.alert {
+    background-color: #dbe9f4;
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.resources {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.resources h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+footer {
+    background-color: var(--primary-blue);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>SLCC Math Final Study Hub</h1>
+    <ul>
+        <li>Home</li>
+        <li>Study Guides</li>
+        <li>Practice Problems</li>
+        <li>Tutoring</li>
+        <li>Videos</li>
+        <li>Exam Tips</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>You’ve Got This.</h2>
+        <h2 style="color: #6ec1e4;">We’ve Got Resources.</h2>
+        <p>Everything you need to succeed on your math final exam. Study smarter, not harder.</p>
+        <button onclick="showMessage()">Get Started</button>
+    </div>
+</section>
+
+<div class="alert">
+    Finals are coming up! Use these resources to stay organized and pass your math final.
+</div>
+
+<section class="resources">
+    <h2>Explore Math Resources</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Study Guides</h3>
+            <p>Review key concepts and formulas for your final exam.</p>
+        </div>
+
+        <div class="card">
+            <h3>Practice Problems</h3>
+            <p>Test your understanding with practice questions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Video Lessons</h3>
+            <p>Watch simple breakdowns of difficult topics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tutoring</h3>
+            <p>Get help from tutors and student support.</p>
+        </div>
+
+        <div class="card">
+            <h3>Exam Tips</h3>
+            <p>Learn strategies to reduce stress and improve performance.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Salt Lake Community College | Math Final Study Campaign
+</footer>
+
+<script>
+function showMessage() {
+    alert("Start studying today! You’ve got this 💪");
+}
+</script>
+
+</body>
+</html>
